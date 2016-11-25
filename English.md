@@ -1,0 +1,7 @@
+* [Description](../wiki/Description)
+* [Requirements](../wiki/Requirements)
+* [Installation](../wiki/Installation)
+* [Configuration](../wiki/Configuration)
+* [License](../wiki/License)
+* [Support](../wiki/Support)
+* [Authors](../wiki/Authors)
