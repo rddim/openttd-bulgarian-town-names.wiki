@@ -10,5 +10,5 @@ Contain the names of all towns, cities and villages in Bulgaria in Cyrillic and 
 5. Bulgarian towns and villages (Cyrillic) _(4558 names)_  
 6. Bulgarian towns and villages (Latin) _(4558 names)_  
 
-**Source:** http://www.nsi.bg/nrnm/ _(valid as at 22th November, 2016)_  
+**Source:** http://www.nsi.bg/nrnm/    
 **Transliteration:** In conformity with the "Transliteration Act" promulgated at 9th March, 2009
